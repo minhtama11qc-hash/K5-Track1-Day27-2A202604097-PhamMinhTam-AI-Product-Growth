@@ -14,4 +14,5 @@ Công cụ: Claude Code (Claude Opus) chạy trong repo. Khai thật: AI soạn 
 | Đỏ của L3 | AI đề xuất, tôi giữ | Đỏ cùng mức O3 (p ≈ 27,4%) thì đèn sớm bật cùng lúc với O3; chọn nửa đường 34.000đ → 19,5% để L3 báo trước |
 | Commit ngưỡng trước khi mở Khối 2 | AI làm theo thứ tự đề | Commit "Tram 1-4" có trước commit dashboard; `kiem_nop_bai.py` mục "Thứ tự commit" in ✓ |
 | Tô màu dashboard | AI soạn, tôi quyết | Khối 2 chỉ có đường giữ chân của mọi người đăng ký: L2 tô ĐỎ có ghi rõ là proxy; 7 chỉ số khác để XÁM thay vì lấy số kế hoạch Khối 1 tô XANH |
+| Duyệt toàn bộ bản nháp của AI | Tôi | Đọc lại cả 5 file, README và AI log trước khi nộp; đồng ý với lựa chọn và lập luận trong bản nháp |
 | Điểm mù chi phí AI người miễn phí | AI phát hiện khi đọc Khối 2 | Tính lại: 9.000 × 2.500 = 22,5 triệu; 610 × 71.000 ≈ 43,3 triệu → ≈ 52%. Không sửa định nghĩa O3, G2 đã commit; ghi vào "Chưa đo được" |
